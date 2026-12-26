@@ -10,7 +10,7 @@ import (
 )
 
 // Version holds the application version, injectible via ldflags.
-var Version = "0.3.0"
+var Version = "0.3.1"
 
 // Config holds the runtime configuration parameters for syslog_sniffer.
 type Config struct {
